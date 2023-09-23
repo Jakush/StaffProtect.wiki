@@ -7,8 +7,5 @@ When there is action logged, it always has action. These actions can be used for
 * PLAYER_CONNECTION _This is used when player obviously disconnects, joins_
 
 ***
-***
 
-
-Incase action you wanted to search does not work, try looking if you spelled the word right, it does not have to be uppercase and as it is transformed uppercase when parsing input. If action still does not work, you can try looking on the source code or asking in support discord.
-***
+Incase action you wanted to search does not work, try looking if you spelled the word right, it does not have to be uppercase and as it is transformed uppercase when parsing input. If action still does not work, you can try looking on the source code or asking in support discord
